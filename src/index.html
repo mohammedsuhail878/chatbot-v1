@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./output.css" rel="stylesheet">
+  <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <div class="relative">
+    <div class="absolute fixed left-6 top-2">
+      <h1 class="text-3xl font-bold text-white">
+        ChatBot
+      </h1>
+    </div>
+  </div>
+  <div class="userInputParent relative">
+      <div class="left-16 fixed z-10 bottom-6">
+      <input type="text" class="userInput w-[520px]  bg-[#252525] mx-[260px] mt-2 mr-0 pl-8 pb-2 h-14 rounded-full text-white text-2xl border-none placeholder:text-lg" placeholder="ask anything...">
+      <button class="sendbtn w-[120px] text-white text-2xl bg-[#252525] h-14 pb-1 rounded-full cursor-pointer">Send</button>
+      <button class="clear-chat-btn w-[120px] text-white text-xl bg-[#252525] h-14 pb-1 rounded-full cursor-pointer">Clear Chats</button>
+    </div>
+   </div>
+
+<div class="relative">
+  <div class="absolute w-full">
+    <div class="chat-container text-white mt-4 h-[500px] overflow-y-auto scrollbar-none"></div> 
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<script src="/src/app.js"></script>
+</body>
+</html>
